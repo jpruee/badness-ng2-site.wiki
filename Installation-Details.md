@@ -6,3 +6,6 @@
 
 4) Run **npm install -g @angular-cli** to install the angular cli
 
+5) Run **ng serve** from the directory to start the server
+
+6) Go to **[localhost](localhost:4200)** to open the app
