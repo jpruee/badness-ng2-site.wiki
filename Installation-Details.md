@@ -8,4 +8,4 @@
 
 5) Run **ng serve** from the directory to start the server
 
-6) Go to **[localhost](localhost:4200)** to open the app
+6) Go to **[localhost](https://localhost:4200)** to open the app
