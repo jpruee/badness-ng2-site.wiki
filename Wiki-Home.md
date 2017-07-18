@@ -1,7 +1,7 @@
 Welcome to the badness-ng2-site wiki!
 
 ## Helpful Links
-[Tour of Heroes](https://angular.io/tutorial) tutorial
+[Tour of Heroes](https://angular.io/tutorial){:target="_blank"} tutorial
 
 [Angular API](https://angular.io/api)
 
