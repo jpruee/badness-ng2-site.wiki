@@ -4,7 +4,7 @@
 
 3) Next, run `npm install` in your local repo directory
 
-4) Run `npm install -g angular-cli` to install the angular cli
+4) Run `npm install -g @angular/cli` to install the angular cli
 
 5) Run `ng serve` from the directory to start the server
 
