@@ -10,3 +10,6 @@
 2) Content page --> embedded video, twitter feed, links to social media, that kind of thing
   
 3) Contact us page --> embedded email form?
+
+4) Request page --> fans can request a specific game or specific type of content (let's play, montages, etc.)
+
