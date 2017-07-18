@@ -6,6 +6,8 @@
     a) Banner
 
     b) Brief description
+
+    c) Maybe embed the most recent content 
   
 2) Content page --> embedded video, twitter feed, links to social media, that kind of thing
   
