@@ -1,11 +1,15 @@
 Welcome to the badness-ng2-site wiki!
 
-Stuff for ng2:
+## Helpful Links
+[Tour of Heroes](https://angular.io/tutorial) (pretty basic, may not need to complete entire thing)
+[Angular API](https://angular.io/api)
 
-JS Package Manager: https://www.npmjs.com/
+## Stuff for ng2
 
-NodeJS: https://nodejs.org/en/
+[JS Package Manager](https://www.npmjs.com/)
 
-Visual Studio Code: https://code.visualstudio.com/
+[NodeJS](https://nodejs.org/en/)
 
-Cmder: https://cmder.net
+[Visual Studio Code](https://code.visualstudio.com/)
+
+[Cmder](https://cmder.net)
