@@ -1,7 +1,7 @@
 
 ## **List of pages we want included with this app**
 
-**1) Landing page / homepage --> what do we want to include here?**  
+**1) Landing page / homepage --> what do we want to include here?  **  
     a) Banner  
     b) Brief description  
     c) Maybe embed the most recent content 
