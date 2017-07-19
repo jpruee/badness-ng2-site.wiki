@@ -1,5 +1,4 @@
-
-## **List of pages we want included with this app**
+ ## **List of pages we want included with this app**
 
 1) Landing page / homepage  
     a) Banner  
