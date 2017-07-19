@@ -6,6 +6,8 @@ Welcome to the badness-ng2-site wiki!
 
 [Angular API](https://angular.io/api)
 
+[Good Tutorial](https://www.tutorialspoint.com/angularjs/index.htm)
+
 ## Stuff for ng2
 
 [JS Package Manager](https://www.npmjs.com/)
