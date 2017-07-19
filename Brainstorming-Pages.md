@@ -1,14 +1,12 @@
 
 ## **List of pages we want included with this app**
 
-1) Landing page / homepage --> what do we want to include here?
-
+1) Landing page / homepage --> what do we want to include here?  
     a) Banner  
     b) Brief description  
     c) Maybe embed the most recent content 
   
-2) Content page
-
+2) Content page  
     a) Twitter follow button, FB like button, join steam group, etc.  
     b) Our most recent yt content embedded on this page  
     c) Our most recent social media activity embedded --> twitter feed, steam group, etc.  
