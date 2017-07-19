@@ -10,6 +10,8 @@ Welcome to the badness-ng2-site wiki!
 
 ## Stuff for ng2
 
+[Navbar example](https://github.com/sirajc/angular2-bs4-navbar)
+
 [JS Package Manager](https://www.npmjs.com/)
 
 [NodeJS](https://nodejs.org/en/)
